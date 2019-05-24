@@ -6,3 +6,5 @@ The Reecore platform features a system where authors and instructors make their 
 Reecore Users access these resources on the platform.
 Transactions and remittances are done using REEX anonymously
 Owners of REEX can either stake their REEX or create masternodes according to the number of REEX being held in their wallets.
+
+![](https://avatars3.githubusercontent.com/u/47284578?s=200&v=4)
